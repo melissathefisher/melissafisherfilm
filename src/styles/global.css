@@ -187,6 +187,10 @@ strong {
   color: #fff;
 }
 
+.site-header--dark .brand {
+  color: #fff;
+}
+
 .brand {
   display: inline-flex;
   align-items: baseline;
