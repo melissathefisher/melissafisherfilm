@@ -378,8 +378,8 @@ strong {
   align-items: flex-end;
   justify-content: center;
   padding-bottom: 31px;
-  background: #000;
-  color: rgba(255,255,255,0.72);
+  background: linear-gradient(0deg, rgba(0,0,0,0.42), transparent 18%);
+  color: rgba(255,255,255,0.82);
   transition: opacity 600ms ease, visibility 600ms ease;
 }
 
