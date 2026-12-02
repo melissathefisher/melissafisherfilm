@@ -946,6 +946,17 @@ strong {
     padding-bottom: 24px;
   }
 
+  .video-shell--background .video-frame,
+  .video-shell--background .video-poster {
+    left: 50%;
+    top: 50%;
+    width: 100vw;
+    height: 56.25vw;
+    min-width: 0;
+    min-height: 0;
+    transform: translate(-50%, -50%);
+  }
+
   .portfolio-grid {
     grid-template-columns: 1fr;
   }
